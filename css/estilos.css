@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(157, 231, 231);
+    color: black;
+}
+
+h1{
+    text-align: center;
+}
+
+label {
+  font-weight: bold;
+}
+
+#suma {
+  font-weight: bold;
+  text-align: center;
+  color: #000000; 
+}
+
+@media(min-width: 100px) and (max-width: 600px){
+    body{
+        background-color: #b4eca1;
+        color: #000000;
+    }
+}
+
+@media(min-width: 601px) and (max-width: 800px){
+    body{
+        background-color: #c565e6;
+        color: #490c5c;
+    }
+}
